@@ -31,11 +31,13 @@ $$\displaylines{I={\displaystyle\int_0^{\pi}e^{-x}\cos(3x)\,\textrm{d}x}\\ \\ u=
 
 # Review
 
+$$\int_{}^{}uv^{\prime}dx=uv-\int_{}^{}vu^{\prime}dx$$
+
 ## Q1
-$$$$
+$$\displaylines{{\displaystyle I=\int e^{2x}\sin(3x)\,\textrm{d}x}\\ \\ u=e^{2x}\Rightarrow u^{\prime}=2e^{2x}\\ v^{\prime}=\sin\left(3x\right)\Rightarrow v=-\frac13\cos3x\\ \\ =-\frac13e^{2x}\cos3x+\frac23\int\left(e^{2x}\cos3x\right)\mathrm{d} x\\ \\ J=\int\left(e^{2x}\cos3x\right)\mathrm{d} x\\ \\ u=e^{2x}\Rightarrow u^{\prime}=2e^{2x}\\ v^{\prime}=\cos3x\Rightarrow v=\frac13\sin3x\\ \\ J=\frac13e^{2x}\sin3x-\frac23I\\ \\ I=-\frac13e^{2x}\cos3x+\frac29e^{2x}\sin3x-\frac49I\\ \\ I=\frac{9}{13}\left(-\frac13e^{2x}\cos3x+\frac29e^{2x}\sin3x\right)\\ \\ I=\frac{e^{2x}\left(2\sin3x-3\cos3x\right)}{13}+C}$$
 
 ## Q2
-$$$$
+$$\displaylines{{\displaystyle I=\int e^{4x}\cos{x}\,\textrm{d}x}\\ \\ u=e^{4x}\Rightarrow u^{\prime}=4e^{4x}\\ v^{\prime}=\cos x\Rightarrow v=\sin x\\ \\ =e^{4x}\sin x-4\int\left(e^{4x}\sin x\right)\mathrm{d} x\\ \\ J=\int\left(e^{4x}\sin x\right)\mathrm{d} x\\ \\ u=e^{4x}\Rightarrow u^{\prime}=4e^{4x}\\ v^{\prime}=\sin x\Rightarrow v=-\cos x\\ \\ =-e^{4x}\cos x+4I\\ \\ I=\frac{e^{4x}\left(\sin x+4\cos x\right)}{17}}$$
 
 ## Q3
-$$$$
+$$\displaylines{{\displaystyle\int_0^{\pi/2}e^{x}\sin{x}\,\textrm{d}x}\\ \\ u=e^{x}\Rightarrow u^{\prime}=e^{x}\\ v^{\prime}=\sin x\Rightarrow v=-\cos x\\ \\ =-e^{x}\cos x+\int\left(e^{x}\cos x\right)\mathrm{d} x\\ \\ u=e^{x}\Rightarrow u^{\prime}=e^{x}\\ v^{\prime}=\cos x\Rightarrow v=\sin x\\ \\ J=\int\left(e^{x}\cos x\right)\mathrm{d} x=e^{x}\sin x-I\\ \\ I=\left\lbrack\frac{e^{x}\left(\sin x-\cos x\right)}{2}\right\rbrack_0^{\frac{\pi}{2}}\\ \\ =\left(\frac{e^{\frac{\pi}{2}}}{2}\right)+\left(\frac12\right)=\dfrac12\left(e^{\pi/2}+1\right)}$$

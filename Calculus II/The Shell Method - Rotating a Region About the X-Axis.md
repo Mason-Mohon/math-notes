@@ -25,10 +25,10 @@ $$\displaylines{x=-2+6y-4y^2=-2\left(2y^2-3y+1\right)=-2\left(y-1\right)\left(2y
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{x=y-2y^2\\ \\ {\displaystyle2\pi\int_0^{1/2}y\left(y-2y^2\right)\textrm{d}y}}$$
 
 ## Q2
-$$$$
+$$\displaylines{x=2y^3-y^4\\ \\ 0=2-y\\ \\ {\displaystyle2\pi\int_0^2y\left(2y^3-y^4\right)\textrm{d}y}}$$
 
 ## Q3
-$$$$
+$$\displaylines{x=2y-y^2\\ \\ 2\pi{\displaystyle{\int_0^2y\left(2y-y^2\right)\textrm{d}y}}}$$
