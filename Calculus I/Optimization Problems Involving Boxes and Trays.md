@@ -37,10 +37,10 @@ $$\displaylines{x=8-2y,z=6-2y\\ \\ V=4y^3-28y^2+48y\\ \\ V^{\prime}=12y^2-56y+48
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{x=3-2y,z=4-2y\\ \\ V=\left(12y-14y^2+4y^3\right)\\ \\ V^{\prime}=12-28y+12y^2=0=3y^2-7y+3\\ \\ y=\frac{7\pm\sqrt{49-36}}{6}=\frac{7\pm\sqrt{13}}{6}=0.57}$$
 
 ## Q2
-$$$$
+$$\displaylines{x=32-2y,z=20-2y\\ \\ V=4y^3-104y^2+640y\\ \\ V^{\prime}=12y^2-208y+640=0=3y^2-52y+160\\ \\ y=\frac{52+\sqrt{52^2-1920}}{6}=\frac{40}{3}=13.3333\\ \\ -\Rightarrow y=4}$$
 
 ## Q3
-$$$$
+$$\displaylines{V=2197\\ \\ 2197=yx^2,y=\frac{2197}{x^2}\\ \\ S=2x^2+4xy=2x^2+\frac{8788}{x}\\ \\ }$$

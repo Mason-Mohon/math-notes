@@ -38,10 +38,10 @@ $$\displaylines{y-xy=2\Rightarrow1-x=\frac{2}{y}\Rightarrow x=1-\frac{2}{y}\\ \\
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{16y=x^4\\ \\ {\displaystyle4\pi\int_0^1\sqrt{y}\:\textrm{d}y}}$$
 
 ## Q2
-$$$$
+$$\displaylines{y=3-x\\ \\ V=\pi\int_1^2\left(9-6x+x^2\right)\mathrm{d} x\\ \\ =\pi\left\lbrack\right\rbrack}$$
 
 ## Q3
 $$$$

@@ -313,12 +313,14 @@ Public notes from Algebra II, Precalculus, Calculus I, Mathematical Foundations 
 
 ## Calculus II
 
+- [Absolute and Conditional Convergence](Calculus%20II/Absolute%20and%20Conditional%20Convergence.md)
 - [Analyzing Second-Degree Taylor Polynomials](Calculus%20II/Analyzing%20Second-Degree%20Taylor%20Polynomials.md)
 - [Analyzing Slope Fields for Autonomous Differential Equations](Calculus%20II/Analyzing%20Slope%20Fields%20for%20Autonomous%20Differential%20Equations.md)
 - [Applying the Integration by Parts Twice](Calculus%20II/Applying%20the%20Integration%20by%20Parts%20Twice.md)
 - [Calculating Acceleration for Plane Motion Using Differentiation](Calculus%20II/Calculating%20Acceleration%20for%20Plane%20Motion%20Using%20Differentiation.md)
 - [Calculating the Displacement of a Particle Using Integration](Calculus%20II/Calculating%20the%20Displacement%20of%20a%20Particle%20Using%20Integration.md)
 - [Calculating the Position Function of a Particle Using Integration](Calculus%20II/Calculating%20the%20Position%20Function%20of%20a%20Particle%20Using%20Integration.md)
+- [Calculating the Total Distance Traveled by a Particle](Calculus%20II/Calculating%20the%20Total%20Distance%20Traveled%20by%20a%20Particle.md)
 - [Calculating Velocity for Plane Motion Using Differentiation](Calculus%20II/Calculating%20Velocity%20for%20Plane%20Motion%20Using%20Differentiation.md)
 - [Calculating Velocity Using Integration](Calculus%20II/Calculating%20Velocity%20Using%20Integration.md)
 - [Calculus II Placement Exam](Calculus%20II/Calculus%20II%20Placement%20Exam.md)
