@@ -37,3 +37,16 @@ $$\displaylines{a_1=60,a_3=15\\ \\ S_{\infty}=\frac{60}{0.5}=120}$$
 
 ## Q3
 $$\displaylines{a_1=48,a_4=\frac34\\ \\ r^{n-m}=\frac{a_{n}}{a_{m}}\Rightarrow r^3=\frac34\cdot\frac{1}{48}=\frac{1}{64}\Rightarrow r=\frac14\\ \\ S_{\infty}=48\cdot\frac43=64}$$
+
+# Review
+
+$$S_{\infty}=\frac{a_1}{1-r},\left|r\right|<1$$
+
+## Q1
+$$\displaylines{a_5=-\frac12,a_8=-\frac{1}{16}\\ \\ r^{n-m}=\frac18=r^3\Rightarrow r=\frac12\\ \\ S_{\infty}=-16}$$
+
+## Q2
+$$\displaylines{0.4+0.08+0.016+0.003\,2+\cdots\\ \\ r=0.2\\ \\ S_{\infty}=\frac{0.4}{0.8}=0.5}$$
+
+## Q3
+$$\displaylines{4.8-1.2+0.3-0.075+\cdots\\ \\ r=-\frac14\\ \\ S_{\infty}=4.8\cdot-\frac45=3.84}$$
