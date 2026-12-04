@@ -35,11 +35,12 @@ $$\displaylines{x=\sqrt{y},x=y^3\\ \\ V=\pi\int_0^1\left(y-y^6\right)\mathrm{d} 
 
 # Review
 
+$$ V=\pi\int_{a}^{b}\left(\left\lbrack f\left(x\right)\right\rbrack^2-\left\lbrack g\left(x\right)\right\rbrack^2\right)\mathrm{d} x $$
 ## Q1
-$$$$
+$$\displaylines{x=\sqrt{y},x=y^4\\ \\ x^2=x^{\frac14}\\ \\ V=\pi\int_0^1\left(y-y^8\right)\mathrm{dy}=\left\lbrack\frac{\pi}{2}y^2-\frac{\pi}{9}y^9\right\rbrack=\frac{7\pi}{18}}$$
 
 ## Q2
-$$$$
+$$\displaylines{y=x-1,y=\sqrt{x-1}\\ \\ V=\pi\int_1^2\left(3x-x^2-2\right)\mathrm{d} x=\pi\left\lbrack\frac32x^2-\frac13x^3-2x\right\rbrack_1^2\\ \\ \left(\frac{18}{3}-\frac83-4\right)-\left(\frac32-\frac13-2\right)\\ \\ -\frac46+\frac56=\frac{\pi}{6}}$$
 
 ## Q3
-$$$$
+$$\displaylines{V=\pi\int_0^2\left(4x+4-4x^2-8x-4\right)\mathrm{d}x=-4\pi\int_0^2\left(x^2+x\right)\mathrm{d} x\\ \\ =-4\pi\left\lbrack\frac13x^3+\frac12x^2\right\rbrack_{-1}^0=\frac{8\pi}{6}-\frac{3\pi}{6}}$$

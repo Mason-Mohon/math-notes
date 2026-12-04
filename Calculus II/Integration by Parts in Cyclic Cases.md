@@ -41,3 +41,10 @@ $$\displaylines{{\displaystyle I=\int e^{4x}\cos{x}\,\textrm{d}x}\\ \\ u=e^{4x}\
 
 ## Q3
 $$\displaylines{{\displaystyle\int_0^{\pi/2}e^{x}\sin{x}\,\textrm{d}x}\\ \\ u=e^{x}\Rightarrow u^{\prime}=e^{x}\\ v^{\prime}=\sin x\Rightarrow v=-\cos x\\ \\ =-e^{x}\cos x+\int\left(e^{x}\cos x\right)\mathrm{d} x\\ \\ u=e^{x}\Rightarrow u^{\prime}=e^{x}\\ v^{\prime}=\cos x\Rightarrow v=\sin x\\ \\ J=\int\left(e^{x}\cos x\right)\mathrm{d} x=e^{x}\sin x-I\\ \\ I=\left\lbrack\frac{e^{x}\left(\sin x-\cos x\right)}{2}\right\rbrack_0^{\frac{\pi}{2}}\\ \\ =\left(\frac{e^{\frac{\pi}{2}}}{2}\right)+\left(\frac12\right)=\dfrac12\left(e^{\pi/2}+1\right)}$$
+
+# Review
+
+$$\int_{}^{}uv^{\prime}dx=uv-\int_{}^{}vu^{\prime}dx$$
+
+## Q1
+$$\displaylines{{\displaystyle I=\int e^{-2x}\sin{x}\,\textrm{d}x}\\ \\ u=e^{-2x}\Rightarrow u^{\prime}=-2e^{-2x}\\ v^{\prime}=\sin x\Rightarrow v=-\cos x\\ \\ I=-e^{-2x}\cos x-2\int e^{-2x}\cos\left(x\right)\mathrm{d} x\\ \\ J=\int e^{-2x}\cos\left(x\right)\mathrm{d} x\\ \\ u=e^{-2x}\Rightarrow u^{\prime}=-2e^{-2x}\\ v^{\prime}=\cos x\Rightarrow v=\sin x\\ \\ J=e^{-2x}\sin x+2I\\ \\ I=-e^{-2x}\cos x-2e^{-2x}\sin x-4I\\ \\ -\dfrac{e^{-2x}}{5}\left(2\sin{x}+\cos{x}\right)+C}$$
