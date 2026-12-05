@@ -41,3 +41,20 @@ $$\displaylines{{\displaystyle{\int_0^2x\sqrt{\left(2-x\right)^3}\,\textrm{d}x}}
 
 ## Q3
 $$\displaylines{{\displaystyle\int\dfrac{x^3\,\textrm{d}x}{\sqrt{1+x^2}},u=1+x^2\Rightarrow x=\sqrt{u-1}},\frac{\mathrm{d} u}{\mathrm{d} x}=2x\Rightarrow x\cdot\mathrm{d} x=\frac12\mathrm{d} u\\ \\ \frac12\int\left(u-1\right)\left(u^{-\frac12}\right)\mathrm{d} u={\displaystyle\dfrac12\int\left(u^{1/2}-u^{-1/2}\right){\textrm{d}u}}}$$
+
+# Review
+
+## Q1
+$$\displaylines{{\displaystyle\int x^3\sqrt{x^2 - 1}\,\textrm{d}x}\\ \\ u=x^2-1,\frac{\mathrm{d} u}{\mathrm{d} x}=2x,x\mathrm{d} x=\frac12\mathrm{d} u,x=\sqrt{u+1}\\ \\ \frac12\int u^{\frac32}+u^{\frac12}\mathrm{d} u=\dfrac15\sqrt{(x^2-1)^5}+\dfrac13\sqrt{(x^2-1)^3}+C}$$
+
+## Q2
+$$\displaylines{{\displaystyle\int\dfrac{2x}{(2x-1)^2}\,\textrm{d}x}\\ \\ u=2x-1,\mathrm{d} u=2\mathrm{d} x,x=\frac{u+1}{2}\\ \\ \int\frac{u+1}{2}u^{-2}\cdot\mathrm{d} u=\frac12\int u^{-1}+u^{-2}\mathrm{d} u=\dfrac12\ln|2x-1|-\dfrac{1}{4x-2}+C}$$
+
+## Q3
+$$\displaylines{{\displaystyle{\int_2^3x\left(3-x\right)^4\,\textrm{d}x}}\\ \\ u=3-x,x=3-u\\ \\ \int_1^0\left(3u^4-u^5\right)\mathrm{d} u=-\left\lbrack\frac35u^5-\frac16u^6\right\rbrack_0^1\\ \\ =\frac{13}{30}}$$
+
+## Q4
+$$\displaylines{{\displaystyle{\int_0^2x\left(x-1\right)^3\,\textrm{d}x}}\\ \\ u=x-1,x=u-1\\ \\ \int_{-1}^1\left(u^4-u^3\right)\mathrm{d} u=\left\lbrack\frac15u^5-\frac14u^4\right\rbrack_{-1}^1=\left(\frac15-\frac14\right)-\left(-\frac15-\frac14\right)=\frac25}$$
+
+## Q5
+$$\displaylines{{\displaystyle\int\dfrac{x^2}{\sqrt{x+1}}\,\textrm{d}x}\\ \\ u=x+1,x=u-1\\ \\ \int\left(u-1\right)^2\left(u^{-\frac12}\right)\mathrm{d} u\\ \\ =\int\left(u^2-2u+1\right)\mathrm{d} u={\displaystyle\int\left(\sqrt{u^3}-2\sqrt{u}+\dfrac{1}{\sqrt{u}}\right)\,\textrm{d}u}}$$

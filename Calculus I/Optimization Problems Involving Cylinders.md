@@ -25,11 +25,9 @@ $$\displaylines{V=\frac{27}{4}\pi,h=\frac{27}{4r^2}\\ \\ C=12\pi rh+1.5\pi r^2=\
 
 # Review
 
+$$\displaylines{V=\pi r^2h\\ \\ S=2\pi rh+2\pi r^2}$$
 ## Q1
-$$$$
+$$\displaylines{S=96\pi=2\pi rh+2\pi r^2\\ \\ rh+r^2=48\\ \\ h=\frac{48}{r}-r\\ \\ V=48\pi r-\pi r^3\\ \\ V^{\prime}=48\pi-3\pi r^2=0\\ \\ r^2=48\cdot\frac13,r=4\\ \\ h=8\\ \\ V=128\pi}$$
 
 ## Q2
-$$$$
-
-## Q3
-$$$$
+$$V=216=r^2h$$
