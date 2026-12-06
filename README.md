@@ -482,6 +482,7 @@ Public notes from Algebra II, Precalculus, Calculus I, Mathematical Foundations 
 - [Quiz 19](Quizzes/Quiz%2019.md)
 - [Quiz 2 - Calculus II](Quizzes/Quiz%202%20-%20Calculus%20II.md)
 - [Quiz 2](Quizzes/Quiz%202.md)
+- [Quiz 20 - Calculus II](Quizzes/Quiz%2020%20-%20Calculus%20II.md)
 - [Quiz 20 Retake](Quizzes/Quiz%2020%20Retake.md)
 - [Quiz 20](Quizzes/Quiz%2020.md)
 - [Quiz 21](Quizzes/Quiz%2021.md)
