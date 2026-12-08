@@ -44,3 +44,16 @@ $$\displaylines{y=x-1,y=\sqrt{x-1}\\ \\ V=\pi\int_1^2\left(3x-x^2-2\right)\mathr
 
 ## Q3
 $$\displaylines{V=\pi\int_0^2\left(4x+4-4x^2-8x-4\right)\mathrm{d}x=-4\pi\int_0^2\left(x^2+x\right)\mathrm{d} x\\ \\ =-4\pi\left\lbrack\frac13x^3+\frac12x^2\right\rbrack_{-1}^0=\frac{8\pi}{6}-\frac{3\pi}{6}}$$
+
+# Review
+
+$$ V=\pi\int_{a}^{b}\left(\left\lbrack f\left(x\right)\right\rbrack^2-\left\lbrack g\left(x\right)\right\rbrack^2\right)\mathrm{d} x $$
+
+## Q1
+$$\displaylines{f\left(x\right)=x=5-y^2,g\left(x\right)=x=3-y\\ \\ {\displaystyle\pi\int_{-1}^2\left([5-y^2]^2-[3-y]^2\right)\textrm{d}y}}$$
+
+## Q2
+$$\displaylines{f\left(x\right)=x=-y^4,g\left(x\right)=-8y\\ \\ {\displaystyle{\pi\int_0^2\left(64y^2-y^8\right)\textrm{d}y}}}$$
+
+## Q3
+$$\displaylines{f\left(x\right)=y=2-x^2,g\left(x\right)=x=\sqrt{y}\\ \\ f\left(x\right)=x=\sqrt{2-y}\\ \\ V=\pi\int_0^1\left(2-y-y\right)\mathrm{d} y=\pi\left\lbrack2y-y^2\right\rbrack_0^1=\pi}$$
