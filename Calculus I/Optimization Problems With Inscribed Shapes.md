@@ -51,3 +51,14 @@ $$\displaylines{r=\sqrt2,h=2\sqrt2\\ \\ A=\frac12l\cdot b\\ \\ b=\sqrt{8-l^2}\\ 
 
 ## Q3
 $$\displaylines{r=\frac72,h=7\\ \\ P=b+l+7\\ \\ P\left(l\right)=l+7+\sqrt{49-l^2}\\ \\ P^{\prime}\left(l\right)=1-\frac{l}{\sqrt{49-l^2}}\\ \\ 2l^2=49\\ \\ l=\frac{7}{\sqrt2}=\frac{7\sqrt2}{2}\\ \\ P\left(\frac{7\sqrt2}{2}\right)=\frac{7\sqrt2}{2}+7+\sqrt{49-\frac{49}{2}}=7\left(1+\sqrt2\right)}$$
+
+# Review
+
+## Q1
+$$\displaylines{r=3,h=6\\ \\ 6=\sqrt{l^2+b^2}\Rightarrow b=\sqrt{36-l^2}\\ \\ A=\frac12l\sqrt{36-l^2}\\ \\ A^{\prime}\left(l\right)=\frac12\sqrt{36-l^2}+\frac12\cdot l\cdot\frac{1}{2\sqrt{36-l^2}}\cdot\left(-2l\right)\\ \\ A^{\prime}\left(l\right)=\frac12\sqrt{36-l^2}-\frac{l^2}{2\sqrt{36-l^2}}=0\Rightarrow36-2l^2=0\Rightarrow l=3\sqrt2\\ \\ A=9}$$
+
+## Q2
+$$\displaylines{r=2\sqrt2,h=4\sqrt2\\ \\ b=\sqrt{32-l^2}\\ \\ A\left(l\right)=\frac12l\sqrt{32-l^2}\\ \\ A^{\prime}\left(l\right)=\frac12\sqrt{32-l^2}-\frac{l^2}{2\sqrt{32-l^2}}=0\Rightarrow l=4\\ \\ A=8}$$
+
+## Q3
+$$\displaylines{h=\sqrt3,P=2\sqrt3+b+l\\ \\ b=\sqrt{12-l^2}\\ \\ P^{\prime}\left(l\right)=-\frac{l}{\sqrt{12-l^2}}+1\Rightarrow\sqrt{12-l^2}=l\\ \\ \sqrt6=l\\ \\ P=2\left(\sqrt3+\sqrt6\right)}$$
