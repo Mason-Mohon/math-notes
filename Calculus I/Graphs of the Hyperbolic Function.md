@@ -12,15 +12,3 @@ $$y=\cosh x$$
 
 $$y=\tanh x$$
 ![](../assets/Pasted%20image%2020260821091234.png)
-
-
-# Review
-
-## Q1
-$$$$
-
-## Q2
-$$$$
-
-## Q3
-$$$$

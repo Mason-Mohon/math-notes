@@ -30,10 +30,10 @@ $$\displaylines{{\displaystyle\int\dfrac{4x^2-3x+4}{x(x^2-x+2)}\,\textrm{d}x}\\ 
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{{\displaystyle\int\dfrac{x^2+2x+17}{(x^2+7)(x+1)}\,\textrm{d}x}\\ \\ x^2+2x+17=\left(Ax+B\right)\left(x+1\right)+C\left(x^2+7\right)\\ \\ x=-1\Rightarrow16=8C,C=2\\ x=0\Rightarrow17=B+14,B=3\\ x=1\Rightarrow20=2A+22,A=-1\\ \\ \int\dfrac{x^2+2x+17}{(x^2+7)(x+1)}\,\textrm{d}x=3\int\frac{1}{x^2+7}\mathrm{d} x-\int\frac{x}{x^2+7}\mathrm{d} x+\int\frac{2}{x+1}\mathrm{d} x\\ \\ =-\dfrac12\ln\left(x^2+7\right)+\dfrac{3}{\sqrt7}\arctan\left(\dfrac{x}{\sqrt7}\right)+2\ln\vert x+1\vert+K}$$
 
 ## Q2
-$$$$
+$$\displaylines{{\displaystyle\int\dfrac{-2x^2-14x+15}{(x+2)(x^2+3)}\,\textrm{d}x}\\ \\ -2x^2-14x+15=\left(Ax+B\right)\left(x+2\right)+C\left(x^2+3\right)\\ \\ x=-2\Rightarrow35=7C,C=5\\ x=0\Rightarrow15=2B+15,B=0\\ x=1\Rightarrow-1=3A+20,A=-7\\ \\ {\displaystyle\int\dfrac{-2x^2-14x+15}{(x+2)(x^2+3)}\,\textrm{d}x}=-7\int\frac{x}{x^2+3}\mathrm{d} x+5\int\frac{1}{x+2}\mathrm{d} x\\ \\ =5\ln|x+2|-\dfrac72\ln\left(x^2+3\right)+K}$$
 
 ## Q3
-$$$$
+$$\displaylines{{\displaystyle\int\dfrac{2x^2-3x-9}{(x+3)(x^2-4x-3)}\,\textrm{d}x}\\ \\ 2x^2-3x-9=\left(Ax+B\right)\left(x+3\right)+C\left(x^2-4x-3\right)\\ \\ x=-3\Rightarrow18=18C,C=1\\ x=0\Rightarrow-9=3B-3,B=-2\\ x=1\Rightarrow-10=4A-14,A=1\\ \\ {\displaystyle\int\dfrac{2x^2-3x-9}{(x+3)(x^2-4x-3)}\,\textrm{d}x}=\int\frac{x-2}{x^2-4x-3}\mathrm{d} x+\int\frac{1}{x+3}\mathrm{d} x\\ \\ \ln\vert x+3\vert+\dfrac12\ln\vert x^2-4x-3\vert+K}$$

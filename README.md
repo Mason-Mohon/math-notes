@@ -418,6 +418,7 @@ Public notes from Algebra II, Precalculus, Calculus I, Mathematical Foundations 
 - [Using Integration by Parts to Calculate Integrals With Logarithms](Calculus%20II/Using%20Integration%20by%20Parts%20to%20Calculate%20Integrals%20With%20Logarithms.md)
 - [Volumes of Revolution Using the Disc Method - Rotation About the Coordinate Axes](Calculus%20II/Volumes%20of%20Revolution%20Using%20the%20Disc%20Method%20-%20Rotation%20About%20the%20Coordinate%20Axes.md)
 - [Volumes of Revolution Using the Washer Method - Rotation About the Coordinate Axes](Calculus%20II/Volumes%20of%20Revolution%20Using%20the%20Washer%20Method%20-%20Rotation%20About%20the%20Coordinate%20Axes.md)
+- [Volumes of Solids With Square Cross-Sections](Calculus%20II/Volumes%20of%20Solids%20With%20Square%20Cross-Sections.md)
 - [Writing an Infinite Geometric Series in Sigma Notation](Calculus%20II/Writing%20an%20Infinite%20Geometric%20Series%20in%20Sigma%20Notation.md)
 
 ## Linear Algebra
@@ -444,6 +445,7 @@ Public notes from Algebra II, Precalculus, Calculus I, Mathematical Foundations 
 - [Applying the Rules of Differentiation and Integration 1](Quizzes/Applying%20the%20Rules%20of%20Differentiation%20and%20Integration%201.md)
 - [Applying the Rules of Differentiation and Integration](Quizzes/Applying%20the%20Rules%20of%20Differentiation%20and%20Integration.md)
 - [Areas Under Curves and the Fundamental Theorem of Calculus](Quizzes/Areas%20Under%20Curves%20and%20the%20Fundamental%20Theorem%20of%20Calculus.md)
+- [Calculating First, Second, and Third-Degree Taylor Polynomials, and the Lagrange Error Bound](Quizzes/Calculating%20First%2C%20Second%2C%20and%20Third-Degree%20Taylor%20Polynomials%2C%20and%20the%20Lagrange%20Error%20Bound.md)
 - [Continuity, Discontinuities, and Differentiability](Quizzes/Continuity%2C%20Discontinuities%2C%20and%20Differentiability.md)
 - [Definite Integrals of Functions from Graphs](Quizzes/Definite%20Integrals%20of%20Functions%20from%20Graphs.md)
 - [Differential Equations, Separation of Variables, and Limits of Exponential Functions](Quizzes/Differential%20Equations%2C%20Separation%20of%20Variables%2C%20and%20Limits%20of%20Exponential%20Functions.md)

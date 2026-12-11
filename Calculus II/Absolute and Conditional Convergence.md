@@ -20,10 +20,17 @@ $$a_{n}=\dfrac{(-1)^{n}}{n^2+6n+9}$$
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{{\displaystyle\sum_{n=1}^{\infty}\dfrac{(-1)^{n+1}}{\sqrt[3] n}}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\left|\dfrac{(-1)^{n+1}}{\sqrt[3]{n}}\right|=\sum_{n=1}^{\infty}\frac{1}{\sqrt[3]{n}}}\\ \\ p=\frac13<1\text{ diverges}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\dfrac{(-1)^{n+1}}{\sqrt[3] n}}\text{ converges by alternating series test}\\ \\ \text{conditionally convergent}}$$
 
 ## Q2
-$$$$
+$$\displaylines{{\displaystyle\sum\limits_{n=1}^{\infty}\dfrac{6(-1)^{n+1}}{\sqrt[3]{n^2}}}\\ \\ \left|b_{n}\right|\Rightarrow p=\frac23<1,\text{ diverges}\\ \\ \text{converges by alternating series test}\\ \\ \text{conditionally convergent}}$$
 
 ## Q3
-$$$$
+$$\displaylines{a_{n}=\dfrac{(-1)^{n}}{\sqrt[3]{4n+1}}\\ \\ \left|a_{n}\right|=\frac{1}{\sqrt[3]{4n+1}}}$$
+
+## Q4
+$$\displaylines{a_{n}=\dfrac{(-1)^{n}3^{n}}{n!},{\displaystyle S=\sum_{n=1}^{\infty}a_{n}}\\ \\ \left|a_{n}\right|=\frac{3^{n}}{n!}\Rightarrow\text{converges by ratio test}}$$
+absolutely convergent, cannot be rearranged
+
+## Q5
+$$\displaylines{a_{n}=\dfrac{(-1)^{n}}{\sqrt[3]{n^2+1}}\\ \\ \left|a_{n}\right|=\frac{1}{\sqrt[3]{n^2+1}},b_{n}=\frac{1}{n^{\frac23}},p<1,\text{ divergent}\\ \\ a_{n}\text{ converges by alternating series test, conditionally convergent, CAN be rearranged}}$$

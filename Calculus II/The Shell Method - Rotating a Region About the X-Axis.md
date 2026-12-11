@@ -32,3 +32,16 @@ $$\displaylines{x=2y^3-y^4\\ \\ 0=2-y\\ \\ {\displaystyle2\pi\int_0^2y\left(2y^3
 
 ## Q3
 $$\displaylines{x=2y-y^2\\ \\ 2\pi{\displaystyle{\int_0^2y\left(2y-y^2\right)\textrm{d}y}}}$$
+
+# Review
+
+$$ V=2\pi\int_{c}^{d}yx\mathrm{d} y=2\pi\int_{c}^{d}yf\left(y\right)\mathrm{d} y $$
+
+## Q1
+$$\displaylines{x=-2+3y-y^2=0=y^2-3y+2,y=1,2\\ \\ V=2\pi\int_1^2\left(-2y+3y^2-y^3\right)\mathrm{d} y\\ \\ 2\pi\left\lbrack-y^2+y^3-\frac14y^4\right\rbrack_1^2\\ \\ =2\pi\left(4-4\right)-2\pi\left(-1+1-\frac14\right)=\frac{\pi}{2}}$$
+
+## Q2
+$$\displaylines{x=-4+5y-y^2\\ \\ {\displaystyle2\pi\int_1^4y\left(-4+5y-y^2\right)\textrm{d}y}}$$
+
+## Q3
+$$\displaylines{x=-8+6y-y^2\\ \\ 2\pi{\displaystyle{\int_2^4y\left(-8+6y-y^2\right)\textrm{d}y}}}$$
