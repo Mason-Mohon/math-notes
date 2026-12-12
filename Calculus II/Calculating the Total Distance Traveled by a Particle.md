@@ -36,11 +36,16 @@ $$\displaylines{v(t)=6t^2-18t=0\Rightarrow t=3\\ \\ s\left(t\right)=2t^3-9t^2\\ 
 
 # Review
 
+$$d=\int_{t_1}^{t_2}\left|v\left(t\right)\right|\mathrm{d}t$$
+
 ## Q1
-$$$$
+$$\displaylines{v(t)=t^3-2t^2,0\leq t\leq3\\ \\ d=\int_0^2v\left(t\right)\mathrm{d} t+\int_2^3v\left(t\right)\mathrm{d} t=\frac{59}{12}}$$
 
 ## Q2
-$$$$
+$$\displaylines{v(t)=-6t+3,T>\frac12,t\in\left(0,T\right)\\ \\ s\left(t\right)=-3t^2+3t\\ \\ 3T^2-3T}$$
 
 ## Q3
-$$$$
+$$\displaylines{v(t)=6t-21,d=\frac{87}{2}\\ \\ s\left(t\right)=3t^2-21t\\ \\ -\left\lbrack3t^2-21t\right\rbrack_0^{\frac72}+\left\lbrack3t^2-21t\right\rbrack_{\frac72}^{T}\\ \\ 3T^2-21T+\frac{147}{2}=\frac{87}{2}\\ \\ T=5}$$
+
+## Q4
+$$\displaylines{s(t)=3t^2-3t+4,v\left(t\right)=6t-3,t=\frac12,0\leq t\leq2.\\ \\ \frac{12}{2}-\left(\frac32-\frac62\right)=\frac{15}{2}}$$

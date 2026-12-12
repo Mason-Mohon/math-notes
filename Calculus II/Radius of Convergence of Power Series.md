@@ -25,5 +25,13 @@ $$\displaylines{\sum_{n=0}^{\infty}\frac{(x-3)^{n}}{(2n)!}=1+\frac{(x-3)}{2!}+\f
 ## Q2
 $$\displaylines{\sum_{n=1}^{\infty}\dfrac{5^{n}(x-4)^{n}}{n!}=5(x-4)+\dfrac{5^2(x-4)^2}{2!}+\dfrac{5^3(x-4)^3}{3!}+\cdots\,.\\ \\ L=\left|x-4\right|\lim_{n\to\infty}\left(\frac{5}{n}\right)=0\\ \\ R=\infty}$$
 
+# Review
+
+## Q1
+$$\displaylines{\sum_{n=1}^{\infty}\dfrac{(x-1)^{3n}}{n^3}\,\\ \\ L=\lim_{n\to\infty}\left|\dfrac{(x-1)^{3n}\cdot\left(x-1\right)^3}{\left(n+1\right)^3}\,\cdot\frac{n^3}{(x-1)^{3n}}\right|=\left|x-1\right|^3\lim_{n\to\infty}\left(\frac{n^3}{\left(n+1\right)^3}\right)\\ \\ 0<x<2\\ \\ x=0\Rightarrow\sum_{n=1}^{\infty}\dfrac{(-1)^{3n}}{n^3}=-1+\frac18-\frac{1}{27}+\cdots\text{ converges}\\ \\ x=2\Rightarrow\sum_{n=1}^{\infty}\dfrac{1}{n^3},p=3>1,\text{ converges}\\ \\ R=1,I=\left\lbrack0,2\right\rbrack}$$
+
+## Q2
+$$\displaylines{{\displaystyle\sum_{n=1}^{\infty}n^2(x+1)^{n}}\\ \\ L=\left|x+1\right|\lim_{n\to\infty}\left(\frac{\left(n+1\right)^2}{n^2}\right)=\left|x+1\right|<1\Rightarrow-2<x<0\\ \\ R=1,I=\left(-2,0\right)}$$
+
 ## Q3
-$$$$
+$$\displaystyle \sum_{n=1}^{\infty}a_n (x-1)^n$$

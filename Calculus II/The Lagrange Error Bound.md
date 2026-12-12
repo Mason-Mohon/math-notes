@@ -32,10 +32,13 @@ $$\displaylines{f(x)=\sqrt{x+1},a=0,x=0.6\\ \\ f^{\prime}\left(x\right)=\frac{1}
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{f(x)=x^{3/2},x=4\\ \\ P_2\left(x\right)=8+3\left(x-4\right)+\frac12f^{\prime\prime}\left(a\right)\left(x-a\right)^2\\ \\ M=f^{\left(3\right)}\left(4\right)=\frac{3}{64}\\ \\ \left|R_2\right|\le\frac{1}{128}\left|x-4\right|^3\le\frac{1}{16}}$$
 
 ## Q2
-$$$$
+$$\displaylines{f(x)=\ln x,a=1,x=1.4\\ \\ M=f^{\left(3\right)}\left(1.4\right)}$$
 
 ## Q3
-$$$$
+$$\displaylines{f\left(x\right)=\ln x,P_3(x)\\ \\ f^{\left(3\right)}\left(x\right)=\frac{2}{x^3},f^{\left(4\right)}\left(x\right)=-\frac{6}{x^4}\\ \\ a=1,x=2\\ \\ R_2\le\frac{-6}{24}}$$
+
+## Q4
+$$\displaylines{f(x)=(4+x)^{3/2},a=0,x=4.5\\ \\ f^{\prime}\left(x\right)=\frac32\sqrt{4+x}\\ \\ f^{\prime\prime}\left(x\right)=\frac{3}{4\sqrt{4+x}}\\ \\ f^{\left(3\right)}\left(x\right)=-\frac{3}{8\sqrt{\left(4+x\right)^3}}\\ f^{\left(3\right)}\left(0\right)=-\frac{3}{64}=-M\\ f^{\left(3\right)}\left(4.5\right)=-\frac{3}{8\cdot9.545941546018392}\\ \\ R_2=\frac{729}{1024}}$$
