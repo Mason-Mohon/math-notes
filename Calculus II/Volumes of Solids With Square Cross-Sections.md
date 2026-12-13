@@ -2,7 +2,7 @@
 2026-12-10
 Math Academy
 Subject: Calculus II
-Topics: Integrals
+Topics: Integrals Volumes of Solids
 ![](../assets/Pasted%20image%2020261210041740.png)
 
 ![](../assets/Pasted%20image%2020261210041842.png)

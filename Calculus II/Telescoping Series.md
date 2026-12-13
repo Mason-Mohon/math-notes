@@ -4,7 +4,7 @@ Math Academy
 Subject: Calculus II
 Topics: Series Partial Fractions
 
-Pasted image 20261211053739.png
+![](../assets/Pasted%20image%2020261211053739.png)
 ## Q1
 $${\displaystyle\sum\limits_{n=4}^{\infty}\dfrac{1}{n(n+1)}}=\lim_{N\to\infty}\left\lbrack\frac14-\frac{1}{N+1}\right\rbrack=\frac14$$
 

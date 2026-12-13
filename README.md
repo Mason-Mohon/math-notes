@@ -420,6 +420,7 @@ Public notes from Algebra II, Precalculus, Calculus I, Mathematical Foundations 
 - [Using Integration by Parts to Calculate Integrals With Logarithms](Calculus%20II/Using%20Integration%20by%20Parts%20to%20Calculate%20Integrals%20With%20Logarithms.md)
 - [Volumes of Revolution Using the Disc Method - Rotation About the Coordinate Axes](Calculus%20II/Volumes%20of%20Revolution%20Using%20the%20Disc%20Method%20-%20Rotation%20About%20the%20Coordinate%20Axes.md)
 - [Volumes of Revolution Using the Washer Method - Rotation About the Coordinate Axes](Calculus%20II/Volumes%20of%20Revolution%20Using%20the%20Washer%20Method%20-%20Rotation%20About%20the%20Coordinate%20Axes.md)
+- [Volumes of Solids With Rectangular Cross Sections](Calculus%20II/Volumes%20of%20Solids%20With%20Rectangular%20Cross%20Sections.md)
 - [Volumes of Solids With Square Cross-Sections](Calculus%20II/Volumes%20of%20Solids%20With%20Square%20Cross-Sections.md)
 - [Writing an Infinite Geometric Series in Sigma Notation](Calculus%20II/Writing%20an%20Infinite%20Geometric%20Series%20in%20Sigma%20Notation.md)
 
