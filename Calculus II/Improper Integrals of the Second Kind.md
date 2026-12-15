@@ -29,10 +29,10 @@ $${\displaystyle\int_0^{16}\dfrac{1}{\sqrt{x}}\,\textrm{d}x=}\lim_{a\to0+}\left\
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{2{\displaystyle\int_0^5\dfrac{1}{\sqrt{25-x^2}}\,\textrm{d}x}=\frac25\lim_{a\to5^{-}}\int_0^{a}\frac{1}{\sqrt{1-\left(\frac{x}{5}\right)}}\mathrm{d} x\\ \\ =\lim_{a\to5^{-}}\left\lbrack2\arcsin\left(\frac{x}{5}\right)\right\rbrack_0^{b}=\pi}$$
 
 ## Q2
-$$$$
+$${\displaystyle{\int_2^5\dfrac{\textrm{d}x}{\sqrt{x^2-4}}}={\displaystyle\lim_{a\to2^{+}}\left(\int_{a}^5\dfrac{\textrm{d}x}{\sqrt{x^2-4}}\right)}}$$
 
 ## Q3
-$$$$
+$${\displaystyle{\int_{-1}^1\dfrac{1}{x^3+1}}}\mathrm{d} x={\displaystyle\lim_{a\to(-1)^{+}}\left(\int_{a}^1\dfrac{1}{x^3+1}\,\textrm{d}x\right)}$$

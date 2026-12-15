@@ -55,3 +55,15 @@ $$\displaylines{\cos(2x)+\cos\left(\sqrt{x}\right)\\ \\ \cos\left(2x\right)=1-2x
 
 ## Q3
 $$\displaylines{e^{-x}+\sin(4x).\\ \\ \sin\left(4x\right)=4x-\frac{32}{3}x^3+\frac{1}{5!}x^5-\cdots\\ \\ e^{-x}=1-x+\frac12x^2-\frac16x^3+\\ \\ e^{-x}+\sin(4x)=1+3x+\frac{x^2}{2}-\frac{65x^3}{6}}$$
+
+# Review
+
+$$ \displaylines{e^{x}=1+x+\frac{1}{2!}x^2+\frac{1}{3!}x^3+\cdots,x\in\left(-\infty,\infty\right)\\ \\ \sin\left(x\right)=x-\frac{1}{3!}x^3+\frac{1}{5!}x^5-\cdots,x\in\left(-\infty,\infty\right)\\ \\ \cos\left(x\right)=1-\frac{1}{2!}x^2+\frac{1}{4!}x^4-\cdots,x\in\left(-\infty,\infty\right)\\ \\ \ln\left(1+x\right)=x-\frac12x^2+\frac13x^3-\cdots,x\in\left(-1,1\right\rbrack\\ \\ \frac{1}{1-x}=1+x+x^2+x^3+\cdots,x\in\left(-1,1\right)\\ \\ \frac{1}{1+x}=1-x+x^2-x^3+\cdots,x\in\left(-1,1\right)} $$
+## Q1
+$$\displaylines{e^{2x}+e^{-2x}\\ \\ =\left(1+2x+\frac{1}{2!}4x^2+\frac{1}{3!}8x^3+\frac{1}{4!}16x^4\right)+\left(1-2x+\frac{1}{2!}4x^2-\frac{1}{3!}8x^3+\frac{1}{4!}16x^4\right)\\ \\ =2+4x^2+\frac43x^4+\cdots}$$
+
+## Q2
+$$\displaylines{\ln{\left(\dfrac{1+4x}{1+3x}\right)}=\ln\left(1+4x\right)-\ln\left(1+3x\right)\\ \\ \ln\left(1+4x\right)=4x-8x^2+\frac{64}{3}x^3\\ \\ \ln\left(1+3x\right)=3x-\frac92x^2+9x^3\\ \\ =x-\frac{7x^2}{2}+\frac{37}{3}x^3}$$
+
+## Q3
+$$\displaylines{e^{x^3}+e^{-x^3}\\ \\ 2+x^6}$$

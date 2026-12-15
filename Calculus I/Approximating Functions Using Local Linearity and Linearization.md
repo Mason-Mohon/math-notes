@@ -41,5 +41,6 @@ $$L\left(x\right)=4+4\left(x-2\right)=4x-4$$
 ## Q2
 $$L\left(x\right)=-\frac{\sqrt3}{2}-\left(x-\frac{2\pi}{3}\right)=\frac{2\pi}{3}-x-\frac{\sqrt3}{2}$$
 
-## Q3
-$$$$
+# Review
+## Q2
+$$\displaylines{8\sqrt[3]{215.5}\,,f(x)=8\sqrt[3]{x}\,,x=216\\ \\ f^{\prime}\left(x\right)=\frac83x^{-\frac23}\\ \\ L\left(x\right)=48-\frac{4}{27}\left(x-216\right)\\ \\ L\left(215.5\right)=48+\frac{2}{27}\left(215.5-216\right)=\frac{1295}{27}}$$

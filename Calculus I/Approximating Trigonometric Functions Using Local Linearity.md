@@ -40,3 +40,11 @@ $$\displaylines{\sin\left(\dfrac{6\pi}{5}\right),f(x)=\sin{x},x=\dfrac{5\pi}{4}.
 
 ## Q3
 $$\displaylines{\tan x,x=\dfrac{\pi}{6}\\ \\ \frac{\sqrt3}{3}+\frac43\left(x-\frac{\pi}{6}\right)=\frac43x+\frac{\sqrt3}{3}-\frac{2\pi}{9}}$$
+
+# Review
+
+## Q1
+$$\,$$
+
+## Q2
+$$$$

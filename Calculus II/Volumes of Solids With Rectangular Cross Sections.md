@@ -4,7 +4,7 @@ Math Academy
 Subject: Calculus II
 Topics: Integrals Volumes of Solids
 
-Pasted image 20261212035542.png
+![](../assets/Pasted%20image%2020261212035542.png)
 
 $$\displaylines{V=\int_{c}^{d}A\left(x\right)\mathrm{d} x,b=\left|y\right|\\ \\ A\left(x\right)=bh}$$
 
