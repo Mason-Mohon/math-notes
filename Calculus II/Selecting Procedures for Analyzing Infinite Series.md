@@ -27,3 +27,14 @@ $$\displaylines{{\displaystyle\sum_{n=1}^{\infty}\dfrac{1}{n^2+4}=a_{n},}b_{n}=\
 
 ## Q3
 $$\displaylines{{\displaystyle\sum_{n=1}^{\infty}\dfrac{2n}{\sqrt{n^2+4}}\Rightarrow f\left(x\right)=\frac{2x}{\sqrt{x^2+4}}\Rightarrow\lim_{a\to\infty}\int_5^{a}\frac{1}{\sqrt{u}}\mathrm{d} x=2\sqrt{a}-2\sqrt5=\infty\text{,  diverges}}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\dfrac{5^{n-1}}{4^{n+1}}}\\ \\ L=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_{n}}\right|=\lim_{n\to\infty}\frac{5\cdot5^{n-1}}{4\cdot4^{n+1}}\cdot\frac{4^{n+1}}{5^{n-1}}=\frac54>1,\text{ diverges}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\dfrac{n!}{5^{n}}}\\ \\ L=\lim_{n\to\infty}\frac{\left(n+1\right)n!}{5\cdot5^{n}}\cdot\frac{5^{n}}{n!}=\lim_{n\to\infty}\left|\frac{n+1}{5}\right|=\infty\text{ diverges}}$$
+
+# Review
+
+## Q1
+$$\displaylines{{\displaystyle\sum_{n=1}^{\infty}a_{n}}\text{ is divergent},\text{ }0<a_{n}\le b_{n},n\ge1\\ \\ {\displaystyle\sum_{n=1}^{\infty}b_{n}}\text{ is divergent. If it was convergent, so would be }a_{n}}$$
+
+## Q2
+$$\displaylines{{\displaystyle\sum_{n=1}^{\infty}e^{-n}},r=\frac{1}{e}<1,\text{ converges by geometric series test}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\dfrac{(n-1)!}{3^{n}}},L=\lim_{n\to\infty}\left|\frac{a_{n+1}}{a_{n}}\right|=\frac{n}{3},\text{ diverges by ratio test}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\dfrac{(-1)^{n}}{\sqrt{n}}}\text{ converges by alternating series test}}$$
+
+## Q3
+$$\displaylines{{\displaystyle\sum_{n=1}^{\infty}\dfrac{2^{n}}{n+2}},L=\frac{2n+4}{n+3}\cdot\frac{\frac{1}{n}}{\frac{1}{n}}=2>1,\text{ diverges}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\dfrac{1}{n^3+n}},\sum_{}^{}b_{n}=\frac{1}{n^3}\text{ coverges by p series},\text{  }\\ b_{n}>a_{n}\text{ converges by direct comparison test}\\ \\ {\displaystyle\sum_{n=1}^{\infty}\dfrac{3^{n}}{2^{n+1}}},a_{n}=\frac12\left(\frac32\right)^{n},r=\frac32>1,\text{ diverges}}$$

@@ -45,3 +45,14 @@ $$\displaylines{x=-4+5y-y^2\\ \\ {\displaystyle2\pi\int_1^4y\left(-4+5y-y^2\righ
 
 ## Q3
 $$\displaylines{x=-8+6y-y^2\\ \\ 2\pi{\displaystyle{\int_2^4y\left(-8+6y-y^2\right)\textrm{d}y}}}$$
+
+# Review
+$$ V=2\pi\int_{c}^{d}yx\mathrm{d}y=2\pi\int_{c}^{d}yf\left(y\right)\mathrm{d}y $$
+## Q1
+$$\displaylines{x=1+2y-y^2\\ \\ V=2\pi\int_0^2\left(y+2y^2-y^3\right)\mathrm{d} y\\ \\ =2\pi\left\lbrack\frac12y^2+\frac23y^3-\frac14y^4\right\rbrack_0^2\\ \\ =2\pi\left(\frac63+\frac{16}{3}-\frac{12}{3}\right)=\frac{20\pi}{3}}$$
+
+## Q2
+$$\displaylines{x=\sqrt{6y-y^2}\\ \\ {\displaystyle2\pi\int_0^6y\sqrt{6y-y^2}\,\textrm{d}y}}$$
+
+## Q3
+$$\displaylines{x=\sqrt{4y-2y^2}\\ \\ {\displaystyle2\pi\int_0^2y\sqrt{4y-2y^2}\,\textrm{d}y}}$$
