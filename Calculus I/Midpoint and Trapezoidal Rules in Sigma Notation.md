@@ -54,3 +54,16 @@ $$\displaylines{y=\dfrac{x+1}{2},a=-1,b=1\\ \\ \Delta x=\frac{2}{n}\\ \\ x_{i}=-
 
 ## Q3
 $$\displaylines{y=\dfrac{1}{x+2},a=1,b=7,n=6\\ \\ \Delta x=1\\ \\ x_{k}=1+k\\ \\ \frac12\left\lbrack f\left(1\right)+2\left(\sum_{k=1}^5f\left(1+k\right)\right)+f\left(7\right)\right\rbrack\\ \\ \frac12\left\lbrack\frac13+2\left(\sum_{k=1}^5f\left(1+k\right)\right)+\frac19\right\rbrack=\frac29+\sum_{k=1}^5\left(\frac{1}{3+k}\right)}$$
+
+# Review
+
+$$\displaylines{\displaylines{x_{i}^{\text{\textasteriskcentered}}=a+\left(i-\frac12\right)\Delta x\\ \\ \Delta x=\frac{b-a}{m}\\ \\ \sum_{i=1}^{m}f\left(x_{i}^{\text{\textasteriskcentered}}\right)\Delta x\\ \\ ---}\\ \\ \frac{\Delta x}{2}\left\lbrack f\left(a\right)+2\left(\sum_{j=1}^{n-1}f\left(x_{j}\right)\right)+f\left(b\right)\right\rbrack\\ \\ x_{j}=a+j\Delta x,\Delta x=\frac{b-a}{n}}$$
+
+## Q1
+$$\displaylines{y=x,x=0,4\\ \\ \Delta x=\frac{4}{m},x_{i}=\frac{4i-2}{m}\\ \\ {\displaystyle\sum_{j=1}^{m}\dfrac{8(2j-1)}{m^2}}}$$
+
+## Q2
+$$\displaylines{y=(x+1)^2,x=0,4\\ \\ \Delta x=\frac{4}{n}\\ \\ x_{k}^{\text{\textasteriskcentered}}=\frac{4}{{n}}\left(k-\frac12\right)\\ \\ S_{M}={\displaystyle\sum_{k=1}^{n}\dfrac{4}{n^3}}\left(4k+n-2\right)^2}$$
+
+## Q3
+$$\displaylines{y=x^2+2,x=1,4,n=3\\ \\ \Delta x=\frac{3}{n},x_{k}=1+\frac{3k}{n}\\ \\ \frac{3}{2n}\left\lbrack18+2\left(\sum_{k=1}^{n-1}f\left(1+\frac{3k}{n}\right)\right)+3\right\rbrack\\ \\ A\approx\frac{21}{2}+\sum_{k=1}^2\left(k^2+2k+3\right)}$$

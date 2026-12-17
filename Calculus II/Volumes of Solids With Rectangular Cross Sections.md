@@ -35,10 +35,10 @@ $$\displaylines{x=-2y+y^2+1,x=1,h=2b\\ \\ V=2\int_0^2\left(y^2-2y\right)^2\mathr
 # Review
 
 ## Q1
-$$$$
+$$\displaylines{x=\dfrac{1}{y^2},x=\dfrac19,y=1,3\\ \\ b=\frac{1}{y^2}-\frac19\\ \\ V={\displaystyle\int_1^3\left(\dfrac{1}{y^4}-\dfrac{2}{9y^2}+\dfrac{1}{81}\right)\textrm{d}y}}$$
 
 ## Q2
-$$$$
+$$\displaylines{b=h=4-4\sqrt{y}\\ \\ V=16\int_0^1\left(1-2\sqrt{y}+y\right)\mathrm{d} y=16\left\lbrack y-\frac43y^{\frac32}+\frac12y^2\right\rbrack_0^1\\ \\ =16\left(\frac66-\frac86+\frac36\right)=\frac{16}{6}=\frac83}$$
 
 ## Q3
-$$$$
+$$\displaylines{y=2x-x^2,y=x-2,b=h\\ \\ A\left(x\right)=\left(x-x^2+2\right)^2\\ \\ x\left(2-x\right)=x-2,x=-1,2\\ \\ V=\int_{-1}^2\left(x^2-x^3+2x-x^3+x^4-2x^2+2x-2x^2+4\right)\mathrm{d} x\\ \\ =\int_{-1}^2\left(x^4-2x^3-3x^2+4x+4\right)\mathrm{d} x\\ \\ =\left\lbrack\frac15x^5-\frac12x^4-x^3+2x^2+4x\right\rbrack_{-1}^2=\frac{81}{10}}$$
