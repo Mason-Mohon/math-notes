@@ -42,3 +42,17 @@ $$\displaylines{f\left(x\right)=\ln x,P_3(x)\\ \\ f^{\left(3\right)}\left(x\righ
 
 ## Q4
 $$\displaylines{f(x)=(4+x)^{3/2},a=0,x=4.5\\ \\ f^{\prime}\left(x\right)=\frac32\sqrt{4+x}\\ \\ f^{\prime\prime}\left(x\right)=\frac{3}{4\sqrt{4+x}}\\ \\ f^{\left(3\right)}\left(x\right)=-\frac{3}{8\sqrt{\left(4+x\right)^3}}\\ f^{\left(3\right)}\left(0\right)=-\frac{3}{64}=-M\\ f^{\left(3\right)}\left(4.5\right)=-\frac{3}{8\cdot9.545941546018392}\\ \\ R_2=\frac{729}{1024}}$$
+
+# Review
+
+
+$$\displaylines{R_{n}\left(x\right)=f\left(x\right)-P_{n}\left(x\right)\\ \\ \left|R_{n}\left(x\right)\right|\le\frac{M}{\left(n+1\right)!}\left|x-a\right|^{n+1}}$$
+
+## Q1
+$$\displaylines{f(x)=\sin{x},P_3\left(x\right),R_3\left(\frac23\right)=?\\ \\ f^{\left(4\right)}\left(x\right)=\sin x\\ f^{\left(4\right)}\left(0\right)=0\\ f^{\left(4\right)}\left(\frac23\right)=\sin\frac23\\ \\ \left|R_{n}\left(\frac23\right)\right|\le\frac{\sin\left(\frac23\right)}{4!}\left(\frac23\right)^4=0.0051}$$
+
+## Q2
+$$\displaylines{f(x)=\ln x,a=2,x=2.3\\ \\ f^{\left(3\right)}\left(x\right)=\frac{2}{x^3},f^{\left(3\right)}\left(2\right)=\frac14,f^{\left(3\right)}\left(2.3\right)=\frac{1}{\left(2.3\right)^3}\\ \\ \left|R_2\left(2.3\right)\right|\le\frac{\frac14}{6}\left(0.3\right)^3=\frac{9}{8000}}$$
+
+## Q3
+$$\displaylines{f(x)=e^{-x},a=0,x=0.5\\ \\ f^{\left(3\right)}\left(x\right)=-\frac{1}{e^{x}},f^{\left(3\right)}\left(0\right)=-1,M=1\\ \\ \left|R_2\left(0.5\right)\right|\le\frac16\left(0.5\right)^3=\frac{1}{48}}$$
