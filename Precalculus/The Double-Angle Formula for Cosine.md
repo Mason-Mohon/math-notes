@@ -12,12 +12,6 @@ $$\dfrac32\cos^2\left(\dfrac{\pi}{10}\right)-\dfrac34=$$
 ## Q7
 $$\displaylines{\cos^4{75^{\circ}}-2\cos^2{75^{\circ}}\sin^2{75^{\circ}}+\sin^4{75^{\circ}}\\ \\ }$$
 
-## Q3
-$$$$
-
-## Q4
-$$$$
-
 # Review
 
 ## Q1

@@ -64,3 +64,16 @@ $$\cos{x} = -\left(x-\dfrac{\pi}{2}\right) + \dfrac{1}{6} \left(x-\dfrac{\pi}{2}
 
 ## Q3
 $$\displaylines{x^{1/4},x=16\\ \\ f^{\prime}\left(x\right)=\frac14x^{-\frac34}\Rightarrow f^{\prime}\left(16\right)=\frac{1}{32}\\ \\ x^{\frac14}=2+\frac{1}{32}\left(x-16\right)\\ \\ 12^{\frac14}=2-\frac18=\frac{15}{8}}$$
+
+# Review
+
+$$\displaylines{f\left(x\right)=f\left(a\right)+f^{\prime}\left(a\right)\left(x-a\right)+\frac{f^{\doubleprime}\left(a\right)}{2!}\left(x-a\right)^2+\frac{f^{\prime\prime\prime}\left(a\right)}{3!}\left(x-a\right)^3+\cdots\\ \\ =\sum_{k=0}^{\infty}\frac{f^{\left(k\right)}\left(a\right)}{k!}\left(x-a\right)^{k}}$$
+
+## Q1
+$$\displaylines{\cot x,a=\frac{\pi}{4},x=\frac{\pi}{4}+0.1\\ \\ f\left(\frac{\pi}{4}+0.1\right)=\cot\left(\frac{\pi}{4}\right)-\csc^2\left(\frac{\pi}{4}\right)\left(0.1\right)+\csc^2\left(\frac{\pi}{4}\right)\cot\left(\frac{\pi}{4}\right)\left(0.01\right)\\ \\ \cot\left(\frac{\pi}{4}+0.1\right)\approx0.82}$$
+
+## Q2
+$$\displaylines{\cos\left(2x\right),a=\frac{\pi}{4}\\ \\ \cos{2x}=-2\left(x-\dfrac{\pi}{4}\right)+\dfrac43\left(x-\dfrac{\pi}{4}\right)^3+\cdots}$$
+
+## Q3
+$$\displaylines{\ln\left(3x\right),a=2\\ \\ f^{\prime}\left(x\right)=\frac{1}{x}\\ \\ f^{\prime\prime}\left(x\right)=-\frac{1}{x^2}\\ \\ \ln(3x)=\ln6+\dfrac12(x-2)-\dfrac18(x-2)^2+\cdots}$$

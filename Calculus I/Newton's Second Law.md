@@ -39,3 +39,14 @@ $$\displaylines{s(t)=t\sin{t},m=1\\ \\ v\left(t\right)=\sin t+t\cos t\\ \\ a\lef
 
 ## Q3
 $$\displaylines{s(t)=\dfrac13t^3+\dfrac12t^2-t,m=7\\ \\ v\left(t\right)=t^2+t-1\\ \\ a\left(t\right)=2t+1\\ \\ F\left(t\right)=14t+7}$$
+
+# Review
+
+## Q1
+$$\displaylines{s(t)=\sin{t}+t^2,m=4,F=?\\ \\ v\left(t\right)=\cos t+2t\\ \\ a\left(t\right)=2-\sin t\\ \\ F=8-4\sin{t}}$$
+
+## Q2
+$$\displaylines{s(t)=\sin{t}-\cos{t},m=6,F=?\\ \\ v\left(t\right)=\cos t+\sin t\\ \\ a\left(t\right)=\cos t-\sin t\\ \\ F=6\cos t-6\sin t}$$
+
+## Q3
+$$\displaylines{m=1.5,s(t)=t^4-t^3\\ \\ F=18t^2-9t}$$
