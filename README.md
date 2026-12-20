@@ -458,6 +458,7 @@ Public notes from Algebra II, Precalculus, Calculus I, Mathematical Foundations 
 - [Calculating First, Second, and Third-Degree Taylor Polynomials, and the Lagrange Error Bound](Quizzes/Calculating%20First%2C%20Second%2C%20and%20Third-Degree%20Taylor%20Polynomials%2C%20and%20the%20Lagrange%20Error%20Bound.md)
 - [Continuity, Discontinuities, and Differentiability](Quizzes/Continuity%2C%20Discontinuities%2C%20and%20Differentiability.md)
 - [Definite Integrals of Functions from Graphs](Quizzes/Definite%20Integrals%20of%20Functions%20from%20Graphs.md)
+- [Differential Equations Using Euler's Method, Separation of Variables, and Taylor Series](Quizzes/Differential%20Equations%20Using%20Euler%27s%20Method%2C%20Separation%20of%20Variables%2C%20and%20Taylor%20Series.md)
 - [Differential Equations, Separation of Variables, and Limits of Exponential Functions](Quizzes/Differential%20Equations%2C%20Separation%20of%20Variables%2C%20and%20Limits%20of%20Exponential%20Functions.md)
 - [Estimating Derivatives, the Mean Value Theorem, and Riemann Sums](Quizzes/Estimating%20Derivatives%2C%20the%20Mean%20Value%20Theorem%2C%20and%20Riemann%20Sums.md)
 - [Finding the Motion of an Object Using Parametric Equations](Quizzes/Finding%20the%20Motion%20of%20an%20Object%20Using%20Parametric%20Equations.md)
