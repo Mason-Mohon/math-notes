@@ -50,3 +50,17 @@ $$\displaylines{f(x)=\ln(x^2)-4x\\ \\ x_0=0.2,x\in\left\lbrack0.2,1\right\rbrack
 
 ## Q3
 $$\displaylines{f(x)=e^{x}-x^3,x\in\left\lbrack3,4\right\rbrack,x_0=3.6\\ \\ f^{\prime}\left(x\right)=e^{x}-3x^2\\ \\ f^{\doubleprime}\left(x\right)=e^{x}-6x\\ \\ x_{n}=x-\frac{e^{x}-3x^2}{e^{x}-6x}\\ \\ x_1=3.752,x_2=3.733}$$
+
+# Review
+
+$$ \displaylines{F\left(x\right)=f\left(x_{n}\right)+f^{\prime}\left(x_{n}\right)\left(x-x_{n}\right)+\frac12f^{\doubleprime}\left(x_{n}\right)\left(x-x_{n}\right)^2\\ \\ F^{\prime}\left(x\right)=f^{\prime}\left(x_{n}\right)+f^{\doubleprime}\left(x_{n}\right)\left(x-x_{n}\right)=0\\ \\ x_{n+1}=x_{n}-\frac{f^{\prime}\left(x_{n}\right)}{f^{\doubleprime}\left(x_{n}\right)}} $$
+
+## Q1
+3 decimals
+$$\displaylines{f(x)=\sin(\left(x-4\right)^2)-x,x\in\left\lbrack0,1\right\rbrack,x_0=0.5\\ \\ f^{\prime}\left(x\right)=\cos\left(x-16\right)-1\\ \\ f^{\prime\prime}\left(x\right)=-\sin\left(x-16\right)\\ \\ x_1=0.5+\frac{\cos\left(-15.5\right)-1}{\sin\left(-15.5\right)}\approx10.082}$$
+
+## Q2
+$$\displaylines{f(x)=x^2\ln(x)-2x+3,x\in\left\lbrack1,3\right\rbrack,x_0=2\\ \\ f^{\prime}\left(x\right)=2x\ln\left(x\right)+x-2\\ \\ f^{\prime\prime}\left(x\right)=2\ln\left(x\right)+3\\ \\ x_{n+1}=x-\frac{2x\ln\left(x\right)+x-2}{2\ln\left(x\right)+3}\\ \\ x_2\approx1.306}$$
+
+## Q3
+$$\displaylines{f(x)=\cos(4x)-x^2,x\in\left\lbrack0.5,1\right\rbrack,x_0=1\\ \\ f^{\prime}\left(x\right)=-2x-4\sin\left(4x\right)\\ \\ f^{\prime\prime}\left(x\right)=2-16\cos\left(4x\right)\\ \\ x_{n}=x-\frac{-2x-4\sin\left(4x\right)}{2-16\cos\left(4x\right)}\\ \\ x_1\approx0.879\\ \\ x_2\approx0.902}$$

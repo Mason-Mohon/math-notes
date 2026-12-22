@@ -41,11 +41,15 @@ $$\displaylines{x=\cos{2t}-3,\quad y=2t^2+\pi t,\qquad0\leq t\lt\pi\\ \\ x^{\pri
 
 # Review
 
+$$ \displaylines{m=\frac{\mathrm{d} y}{\mathrm{d} x}=\frac{y^{\prime}\left(t\right)}{x^{\prime}\left(t\right)}\\ \\ m_{n}=-\frac{1}{m}=-\frac{x^{\prime}\left(t\right)}{y^{\prime}\left(t\right)}\\ \\ y-y_1=m\left(x-x_1\right)} $$
+
 ## Q1
-$$$$
+$$\displaylines{x=t^3-3t,\quad y=2-t,\quad-\infty<t<\infty,t=0\\ \\ \frac{\mathrm{d} y}{\mathrm{d} x}=-\frac{1}{3t^2-3}=m,m_{n}=3t^2-3\\ \\ y-2=-3x}$$
 
 ## Q2
-$$$$
+find where tangent curve is vertical
+$$\displaylines{x=2t^{3/2},\quad y=12t+1,\quad t\geq0\\ \\ \frac{\mathrm{d} y}{\mathrm{d} x}=\frac{12}{\frac43\sqrt{t}},t=0}$$
 
 ## Q3
-$$$$
+Find where normal is vertical
+$$\displaylines{x=2\cos{5t}-13,\quad y=\sin{5t}+3,\qquad0\leq t\lt\dfrac{\pi}{2}\\ \\ m_{n}=-\frac{\mathrm{d} x}{\mathrm{d} y}=-\frac{-10\sin\left(5t\right)}{5\cos\left(5t\right)}=2\frac{\sin\left(5t\right)}{\cos\left(5t\right)}\\ \\ \cos\left(5t\right)=0,t=\frac{\pi}{10},\frac{3\pi}{10}}$$

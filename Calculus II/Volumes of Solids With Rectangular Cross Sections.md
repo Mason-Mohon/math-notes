@@ -42,3 +42,16 @@ $$\displaylines{b=h=4-4\sqrt{y}\\ \\ V=16\int_0^1\left(1-2\sqrt{y}+y\right)\math
 
 ## Q3
 $$\displaylines{y=2x-x^2,y=x-2,b=h\\ \\ A\left(x\right)=\left(x-x^2+2\right)^2\\ \\ x\left(2-x\right)=x-2,x=-1,2\\ \\ V=\int_{-1}^2\left(x^2-x^3+2x-x^3+x^4-2x^2+2x-2x^2+4\right)\mathrm{d} x\\ \\ =\int_{-1}^2\left(x^4-2x^3-3x^2+4x+4\right)\mathrm{d} x\\ \\ =\left\lbrack\frac15x^5-\frac12x^4-x^3+2x^2+4x\right\rbrack_{-1}^2=\frac{81}{10}}$$
+
+# Review
+
+$$ \displaylines{V=\int_{c}^{d}A\left(x\right)\mathrm{d} x,b=\left|y\right|\\ \\ A\left(x\right)=bh} $$
+
+## Q1
+$$\displaylines{x=4-y^4,y=0,\sqrt2,h=2b\\ \\ A\left(x\right)=\left(8-2y^4\right)\left(4-y^4\right)=32-16y^4+2y^8\\ \\ V=\int_0^{\sqrt2}\left(32-16y^4+2y^8\right)\mathrm{d} y}$$
+
+## Q2
+$$\displaylines{b=\dfrac{6}{x}-1,h=2b,x=1,6\\ \\ A\left(x\right)=2\left(\frac{6}{x}-1\right)^2\\ \\ V=2\int_1^6\left(\frac{6}{x}-1\right)^2\mathrm{d} x={\displaystyle2\int_1^6\left(\dfrac{36}{x^2}-\dfrac{12}{x}+1\right)\textrm{d}x}}$$
+
+## Q3
+$$\displaylines{b=\sqrt{2y-y^2},h=6b\\ \\ V=6\int_0^2\left(2y-y^2\right)\mathrm{d} y\\ \\ =6\left\lbrack y^2-\frac13y^3\right\rbrack_0^2=6\left(4-\frac83\right)=24-16=8}$$
