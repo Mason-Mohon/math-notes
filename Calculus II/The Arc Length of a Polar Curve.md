@@ -24,11 +24,24 @@ $$\displaylines{r=5^{\theta/2},0\leq\theta\leq2\\ \\ \frac{\mathrm{d} r}{\mathrm
 
 # Review
 
+
+$$L=\int_{\theta_1}^{\theta_2}\sqrt{r^2+\left(\frac{\mathrm{d} r}{\mathrm{d}\theta}\right)^2}\mathrm{d}\theta$$
+
 ## Q1
-$$$$
+$$r=2e^{3\theta},-\dfrac{\pi}{2}\leq\theta\leq\dfrac{\pi}{2} \\
+\\
+L=\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}\sqrt{4e^{6\theta}+36e^{6\theta}}\mathrm{d}\theta=2\sqrt{10}\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}e^{3\theta}\mathrm{d}\theta \\
+\\
+=\left\lbrack\frac{2\sqrt{10}}{3}e^{3\theta}\right\rbrack_{-\frac{\pi}{2}}^{\frac{\pi}{2}}=\frac{2\sqrt{10}}{3}e^{\frac{3\pi}{2}}-\frac{2\sqrt{10}}{3}e^{-\frac{3\pi}{2}}
+$$
 
 ## Q2
-$$$$
+$$r=1-\sin\theta,0\leq\theta\leq\dfrac{\pi}{4} \\
+\\
+L=\int_0^{\frac{\pi}{4}}\sqrt{1-2\sin\theta+\sin^2\theta+\cos^2\theta}\mathrm{d}\theta=\int_0^{\frac{\pi}{4}}\sqrt{2-2\sin\theta}\mathrm{d}\theta \\
+\\
+L=\left\lbrack4\cos\left(\frac{\pi}{4}-\frac{\theta}{2}\right)\right\rbrack_0^{\frac{\pi}{4}}=
+$$
 
 ## Q3
-$$$$
+$$r=1+2\sin \theta$$

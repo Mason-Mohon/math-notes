@@ -56,3 +56,14 @@ $$\displaylines{f(x)=\ln x,a=2,x=2.3\\ \\ f^{\left(3\right)}\left(x\right)=\frac
 
 ## Q3
 $$\displaylines{f(x)=e^{-x},a=0,x=0.5\\ \\ f^{\left(3\right)}\left(x\right)=-\frac{1}{e^{x}},f^{\left(3\right)}\left(0\right)=-1,M=1\\ \\ \left|R_2\left(0.5\right)\right|\le\frac16\left(0.5\right)^3=\frac{1}{48}}$$
+
+# Review
+
+## Q1
+$$\displaylines{f(x)=e^{x},P_3(x),a=1,x=0.65,\left|R_3\right|\le?\\ \\ \left|R_4\left(x\right)\right|\le\frac{M}{24}\left|0.35\right|^4\\ \\ M=\left|f^{\left(4\right)}\left(1\right)\right|=e\\ \\ \left|R_3\right|\le\frac{e}{24}\left(0.35\right)^4\\ \\ \left|R_3\right|\leq0.001\,7}$$
+
+## Q2
+$$\displaylines{f(x)=\sqrt{x},P_2(x),a=1,x=2\\ \\ \left|R_2\right|\le\frac{M}{6}\\ \\ M=\left|f^{\left(3\right)}\left(x\right)\right|=\frac{3}{8x^{\frac52}}\\ \\ \left|R_2\right|\leq\dfrac{1}{16}}$$
+
+## Q3
+$$\displaylines{f(x)=e^{x},R_3,a=0,x=-\frac13\\ \\ M=1\\ \\ \frac{1}{24}\cdot\left(\frac13\right)^4=\frac{1}{1944}\\ \\ \left|R_3\right|\leq0.000\,51}$$

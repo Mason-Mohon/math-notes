@@ -67,3 +67,16 @@ $$\displaylines{y=2\text{arsech}\left(x^2\right)\\ \\ y^{\prime}=-\frac{2}{x^2\s
 
 ## Q5
 $$\displaylines{f\left(x\right)=\frac{\text{arsech}\left(x\right)}{\sqrt{x}}\\ \\ f^{\prime}\left(x\right)=\frac{1}{x}\left(-\frac{\sqrt{x}}{x\sqrt{1-x^2}}-\frac{\text{arsech}\left(x\right)}{2\sqrt{x}}\right)\\ \\ f^{\prime}(x)=-\dfrac{1}{x\sqrt{x}}\left(\frac{1}{\sqrt{1-x^2}}+\frac{\text{arsech}\left(x\right)}{2}\right)}$$
+
+# Review
+
+## Q1
+$$\displaylines{f\left(x\right)=\frac{\mathrm{arcoth}x}{x^2},f^{\prime}\left(x\right)=g\left(x\right)-\frac{2\mathrm{arcoth}x}{x^3}\\ \\ {\frac{x^2}{1-x^2}}\cdot\frac{1}{x^4}-\frac{2x\mathrm{arcoth}x}{x^4}}$$
+
+## Q2
+$$\displaylines{\frac14ar\operatorname{\mathrm{sech}}\left(x^4\right)\\ \\ \frac{\mathrm{d} y}{\mathrm{d} x}=-\frac{1}{x^4\sqrt{1-x^8}}\cdot\frac14\cdot4x^3=-\frac{1}{x\sqrt{1-x^8}}}$$
+
+## Q3
+$$y=\arsech\left(\sqrt[3]{x}\right) \\
+\frac{\mathrm{d} y}{\mathrm{d} x}=\frac{1}{3x^{\frac23}}\cdot-\frac{1}{x^{\frac13}\sqrt{1-x^{\frac23}}}
+$$

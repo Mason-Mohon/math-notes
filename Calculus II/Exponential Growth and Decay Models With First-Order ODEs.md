@@ -2,7 +2,7 @@
 2026-09-29
 Math Academy
 Subject: Calculus II
-Topics: ODEs Differentiation
+Topics: ODEs Differentiation Growth and Decay
 
 $$\displaylines{\frac{dP}{\mathrm{d} t}=rP,P=P\left(t\right),r>0\text{ is a constant of proportionality}\\ \\ P\left(t\right)=P_0e^{rt},P_0=P\left(0\right)\text{ is the general solution}}$$
 
