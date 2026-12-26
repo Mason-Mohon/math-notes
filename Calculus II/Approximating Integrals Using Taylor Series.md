@@ -24,10 +24,23 @@ $$\displaylines{{\displaystyle\int_0^{1/2}\dfrac{1}{1-2x^3}\mathrm{d} x=\int\lef
 # Review
 
 ## Q1
-$$$$
+$${\displaystyle{\arctan{x}=\int_0^{x}\dfrac{1}{1+t^2}}}\mathrm{d} t \\
+\\
+=\int\left(1-t^2+t^4-t^6+\cdots\right)\mathrm{d} x=x-\frac{x^3}{3}+\frac{x^5}{5}-\frac{x^7}{7}+\cdots
+$$
 
 ## Q2
-$$$$
+$${\displaystyle\int x\cos\left(x^2\right)\mathrm{d} x} \\
+\\
+=\int x\left(1-\frac{1}{2!}x^4+\frac{1}{4!}x^8-\cdots\right)\mathrm{d} x=\int\left(x-\frac{1}{2!}x^5+\frac{1}{4!}x^9-\cdots\right)\mathrm{d} x \\
+\\
+=C+\frac{x^2}{2}-\frac{x^6}{12}+\frac{x^{10}}{240}-\cdots
+$$
 
 ## Q3
-$$$$
+$$\int_0^{x}\frac{\cos t-1}{t}\mathrm{d}t \\
+\\
+=\int\frac{1}{x}\left(1-\frac{1}{2!}x^2+\frac{1}{4!}x^4-\cdots\right)\mathrm{d} x-\ln x \\
+\\
+{\displaystyle\int_0^{x}\dfrac{\cos{t}-1}{t}\mathrm{d} t=-\dfrac14x^2+\dfrac{1}{96}x^4-\dfrac{1}{4\,320}x^6+\cdots}
+$$

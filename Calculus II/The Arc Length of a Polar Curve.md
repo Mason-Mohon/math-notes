@@ -44,4 +44,6 @@ L=\left\lbrack4\cos\left(\frac{\pi}{4}-\frac{\theta}{2}\right)\right\rbrack_0^{\
 $$
 
 ## Q3
-$$r=1+2\sin \theta$$
+$$r=1+2\sin\theta,0\leq\theta\leq\pi \\
+{\displaystyle{\int_0^{\pi}\sqrt{5+4\sin\theta}\,\textrm{d}\theta}}
+$$

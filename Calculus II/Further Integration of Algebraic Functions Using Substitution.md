@@ -58,3 +58,35 @@ $$\displaylines{{\displaystyle{\int_0^2x\left(x-1\right)^3\,\textrm{d}x}}\\ \\ u
 
 ## Q5
 $$\displaylines{{\displaystyle\int\dfrac{x^2}{\sqrt{x+1}}\,\textrm{d}x}\\ \\ u=x+1,x=u-1\\ \\ \int\left(u-1\right)^2\left(u^{-\frac12}\right)\mathrm{d} u\\ \\ =\int\left(u^2-2u+1\right)\mathrm{d} u={\displaystyle\int\left(\sqrt{u^3}-2\sqrt{u}+\dfrac{1}{\sqrt{u}}\right)\,\textrm{d}u}}$$
+
+# Review
+
+## Q1
+$${\displaystyle\int x\sqrt{3x+1}\,\mathrm{d} x} \\
+\\
+u=3x+1,\frac13\mathrm{d} u=\mathrm{d} x,x=\frac{u}{3}-\frac13 \\
+\\
+\frac13\int\left(\frac{u^{\frac32}}{3}-\frac{u^{\frac12}}{3}\right)\mathrm{d} u \\
+\\
+\frac13\left(\frac{2}{15}u^{\frac52}-\frac29u^{\frac32}\right)+C=\dfrac{2}{45}\sqrt{(3x+1)^5}-\dfrac{2}{27}\sqrt{(3x+1)^3}+C
+$$
+
+## Q2
+$${\displaystyle\int x\sqrt[4]{x+3}\,\mathrm{d} x} \\
+\\
+u=x+3,x=u-3 \\
+\\
+\int\left(u^{\frac54}-3u^{\frac14}\right)\mathrm{d} u \\
+\\
+=\frac49u^{\frac94}-\frac{12}{5}u^{\frac54}+C
+$$
+
+## Q3
+$${\displaystyle{\int_{1/2}^{-5/2}\dfrac19x(1-2x)^2\,\mathrm{d} x}} \\
+\\
+u=1-2x,-\frac12\mathrm{d} u=\mathrm{d} x,x=\frac12-\frac{u}{2} \\
+\\
+-\frac{1}{36}\int_0^6\left(u^2-u^3\right)\mathrm{d} u \\
+\\
+=-\frac{1}{36}\left\lbrack\frac13u^3-\frac14u^4\right\rbrack_0^6=-\frac{1}{36}\left(72-324\right)=7
+$$

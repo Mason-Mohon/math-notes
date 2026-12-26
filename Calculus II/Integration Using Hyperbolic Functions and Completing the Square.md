@@ -40,10 +40,19 @@ $$\displaylines{\frac{1}{16}\int\frac{1}{1-\left(\frac{x-3}{4}\right)^2}\mathrm{
 # Review
 
 ## Q1
-$$$$
+$$\int\frac{1}{\sqrt{\left(x+5\right)^2-36}}\mathrm{d}x=\frac16\int\frac{1}{\sqrt{\left(\frac{x+5}{6}\right)^2-1}}\mathrm{d}x \\
+\\
+\operatorname{\mathrm{arcosh}}\left(\frac{x+5}{6}\right)+C
+$$
 
 ## Q2
-$$$$
+$$\int\frac{1}{\sqrt{9x^2-36x+45}}\mathrm{d} x=\frac13\int\frac{1}{\sqrt{x^2-4x+4+1}}\mathrm{d} x \\
+\\
+=\frac13\int\frac{1}{\sqrt{\left(x-2\right)^2+1}}\mathrm{d} x=\frac13\operatorname{\mathrm{arsinh}}\left(x-2\right)+C
+$$
 
 ## Q3
-$$$$
+$$\int\frac{1}{\sqrt{x^2-12x+36+5}}\mathrm{d} x=\frac{1}{\sqrt5}\int\frac{1}{\sqrt{\left(\frac{x-6}{\sqrt5}\right)^2+1}}\mathrm{d} x \\
+\\
+\operatorname{\mathrm{arsinh}}\left(\frac{x-6}{\sqrt5}\right)+C
+$$

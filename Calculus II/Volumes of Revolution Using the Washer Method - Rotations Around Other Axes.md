@@ -45,11 +45,41 @@ $$\displaylines{x=3,x_{i}=y,x_{o}=y^2\\ \\ V=\pi\int_0^1\left(y^4-7y^2+6y\right)
 
 # Review
 
+$$\displaylines{V_{\text{outer}}=\pi\int_{a}^{b}\left\lbrack\left(upper\right)-\left(lower\right)\right\rbrack^2\mathrm{d} x\\ \\ V_{\text{inner}}=\pi\int_{a}^{b}\left\lbrack\left(upper\right)-\left(lower\right)\right\rbrack^2\mathrm{d} x\\ \\ V=V_{\text{outer}}-V_{\text{inner}}}$$
+
 ## Q1
-$$$$
+$$\displaylines{y_{o}=\dfrac{x}{3},y_{i}=\sqrt{x},y\in\left\lbrack0,3\right\rbrack,x=-3\\ \\ V=\pi\int_0^3\left(\left\lbrack3y+3\right\rbrack^2-\left\lbrack y^2+3\right\rbrack^2\right)\mathrm{d} y}$$
 
 ## Q2
-$$$$
+$$x_{o}=\frac{3}{y},x_{i}=4-y \\
+\\
+V=\pi\int_1^3\left(\left\lbrack4-\frac{3}{y}\right\rbrack^2-y^2\right)\mathrm{d} y
+$$
 
 ## Q3
-$$$$
+$$y_{i}=x^2-2,y_{o}=-x^2,y=-2 \\
+\\
+V=\pi\int_{-1}^1\left(\left\lbrack-x^2+2\right\rbrack^2-x^4\right)\mathrm{d} x \\
+\\
+=4\pi\int_{-1}^1\left(x^2+1\right)\mathrm{d} x=4\pi\left\lbrack\frac13x^3+x\right\rbrack_{-1}^1 \\
+\\
+=\left(\frac{4\pi}{3}+\frac{12\pi}{3}\right)-\left(-\frac{4\pi}{3}+\frac{12\pi}{3}\right)=\frac{16\pi}{3}
+$$
+
+## Q4
+$$x_{i}=9-y^2,x_{o}=9-3y \\
+\\
+V=\pi\int_0^3\left(9y^2-y^4\right)\mathrm{d} y=\pi\left\lbrack3y^3-\frac15y^5\right\rbrack_0^3 \\
+\\
+V=81\pi-\frac{243\pi}{5}=\frac{162\pi}{5}
+$$
+
+## Q5
+$$y_{o}=x,y_{i}=4-x^2,y=5 \\
+\\
+V=\pi\int_0^1\left(x^2-10x+25-x^4-2x^2-1\right)\mathrm{d} x \\
+\\
+V=\pi\int_0^1\left(-10x+24-x^4-x^2\right)\mathrm{d} x=\pi\left\lbrack5x^2+24x-\frac15x^5-\frac13x^3\right\rbrack_0^1 \\
+\\
+=-5\pi+24\pi-\frac{\pi}{5}-\frac{\pi}{3}=\frac{277\pi}{15}
+$$
